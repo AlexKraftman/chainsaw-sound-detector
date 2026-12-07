@@ -41,6 +41,7 @@ pip install transformers datasets evaluate soundfile librosa torch accelerate
 Инференс: Модель корректно определяет звук бензопилы на тестовых .wav файлах.
 
 🖼 Визуализация и пример работы
+![Uploading image.png…]()
 
 
 
