@@ -51,5 +51,6 @@ text
 🔗 Ссылки
 Ссылка на датасет rfcx/frugalai на Hugging Face
 https://huggingface.co/datasets/rfcx/frugalai
+
 Ссылка на базовую модель AST
 https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593
