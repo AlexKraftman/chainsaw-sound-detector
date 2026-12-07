@@ -54,3 +54,6 @@ https://huggingface.co/datasets/rfcx/frugalai
 
 Ссылка на базовую модель AST
 https://huggingface.co/MIT/ast-finetuned-audioset-10-10-0.4593
+
+Ссылка на аудио данные для предсказаний
+https://drive.google.com/file/d/1SaKx15TH12LgCdE6w0hWoqRfxvr3MqEy/view?usp=sharing
