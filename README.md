@@ -22,6 +22,7 @@
 
 bash
 pip install transformers datasets evaluate soundfile librosa torch accelerate
+
 Для доступа к датасету rfcx/frugalai авторизуйтесь в Hugging Face (понадобится токен с правами на чтение) и примите условия на странице датасета.
 
 Запустите все ячейки по порядку. Скрипт автоматически скачает данные, обучит модель и сохранит веса в папку ./my_chainsaw_detector.
@@ -38,10 +39,12 @@ pip install transformers datasets evaluate soundfile librosa torch accelerate
 🖼 Визуализация и пример работы
 (Здесь вы можете вставить скриншот или ссылку на аудиофайл, где модель предсказала класс "Бензопила")
 Пример вывода программы:
+<img width="820" height="374" alt="image" src="https://github.com/user-attachments/assets/322d8baf-cb18-4809-a109-24bea9e8338b" />
 
 text
 Предсказанный класс: 0 (уверенность: 98.54%)
 🚨 Обнаружена бензопила!
+
 📝 Выводы и ограничения
 В ходе работы был создан прототип, который закрывает задачу мониторинга. Однако стоит учитывать:
 
